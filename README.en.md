@@ -1,0 +1,24 @@
+# Gmeria — Project Showcase
+
+**AI-assisted knowledge management and audio transcription | Independent project in development**
+
+[Español](README.es.md) · [Architecture](docs/architecture.md) · [Technical decisions](docs/decisions.md)
+
+Gmeria explores how audio recordings, notes and documents can become searchable, useful knowledge with AI assistance. The application is being developed as a progressive web app (PWA).
+
+## Project scope
+- Audio transcription and note organization.
+- AI-assisted analysis and writing.
+- Document import and knowledge management.
+
+## Technology
+Cloudflare Workers, D1, R2 and web technologies. These describe the project direction; this showcase does not certify the implementation status of individual features.
+
+## Evidence
+Screenshots, a sanitized demonstration and reproducible measurements will be added after reviewing the private repository. No benchmark results are claimed yet.
+
+## Author
+Felipe Grandón · [Portfolio](https://fel-os19.github.io/) · [GitHub](https://github.com/fel-os19)
+
+## Source availability
+This repository contains presentation material only. The application source code is private. No license to the underlying application is granted.

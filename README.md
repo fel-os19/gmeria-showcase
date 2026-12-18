@@ -1,24 +1,35 @@
-# Gmeria — Project Showcase
+# Gmeria — Presentación técnica
 
-**AI-assisted knowledge management and audio transcription | Independent project in development**
+**Proyecto independiente en desarrollo · Gestión del conocimiento y transcripción de audio asistidas por IA**
 
-[Español](README.es.md) · [Architecture](docs/architecture.md) · [Technical decisions](docs/decisions.md)
+[English](README.en.md) · [Arquitectura conceptual](docs/architecture.md) · [Decisiones técnicas](docs/decisions.md) · [Portafolio](https://fel-os19.github.io/gmeria.html)
 
-Gmeria explores how audio recordings, notes and documents can become searchable, useful knowledge with AI assistance. The application is being developed as a progressive web app (PWA).
+## Motivación
 
-## Project scope
-- Audio transcription and note organization.
-- AI-assisted analysis and writing.
-- Document import and knowledge management.
+Las reuniones, clases y sesiones de estudio generan información dispersa entre grabaciones, documentos y notas. Gmeria explora un espacio personal que ayude a capturar, organizar y consultar ese conocimiento mediante una aplicación web progresiva.
 
-## Technology
-Cloudflare Workers, D1, R2 and web technologies. These describe the project direction; this showcase does not certify the implementation status of individual features.
+## Alcance del proyecto
 
-## Evidence
-Screenshots, a sanitized demonstration and reproducible measurements will be added after reviewing the private repository. No benchmark results are claimed yet.
+- Captura y transcripción de audio.
+- Biblioteca de notas y documentos.
+- Organización de información y asistencia mediante inteligencia artificial.
 
-## Author
-Felipe Grandón · [Portfolio](https://fel-os19.github.io/) · [GitHub](https://github.com/fel-os19)
+El repositorio público contiene documentación de presentación, no la aplicación ejecutable. El estado individual de estas funciones y la arquitectura permanecen sujetos a validación del repositorio privado.
 
-## Source availability
-This repository contains presentation material only. The application source code is private. No license to the underlying application is granted.
+## Tecnología y diseño
+
+| Componente | Propósito conceptual |
+| --- | --- |
+| PWA | Interfaz web multidispositivo |
+| Cloudflare Workers | Procesamiento serverless |
+| D1 | Persistencia relacional |
+| R2 | Almacenamiento de archivos previsto en el diseño |
+| Servicios de IA | Transcripción y análisis asistido |
+
+## Evidencia y próximos pasos
+
+La arquitectura es conceptual. Se incorporarán capturas con datos ficticios y medidas reproducibles una vez revisada la implementación. No se declaran benchmarks, cifras de usuarios ni auditorías de seguridad sin evidencia.
+
+**Código fuente:** privado. Se puede solicitar una demostración o contacto a través del portafolio; el acceso de prueba no está abierto públicamente.
+
+Autor: Felipe Grandón · [GitHub](https://github.com/fel-os19)
