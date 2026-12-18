@@ -1,0 +1,11 @@
+.env
+.env.*
+.dev.vars*
+*.pem
+*.key
+*.zip
+node_modules/
+.wrangler/
+*.sqlite*
+*.db
+*.log
