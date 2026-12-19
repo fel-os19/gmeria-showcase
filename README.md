@@ -1,3 +1,6 @@
+<!-- GMERIA-APP-LINK -->
+[**Abrir Gmeria**](https://gmeria.retouh223.workers.dev/)
+
 # Gmeria — Presentación técnica
 
 **Proyecto independiente en desarrollo · Gestión del conocimiento y transcripción de audio asistidas por IA**

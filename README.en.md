@@ -1,3 +1,6 @@
+<!-- GMERIA-APP-LINK -->
+[**Open Gmeria**](https://gmeria.retouh223.workers.dev/)
+
 # Gmeria — Project Showcase
 
 **AI-assisted knowledge management and audio transcription | Independent project in development**
