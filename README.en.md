@@ -3,6 +3,17 @@
 
 # Gmeria — Project Showcase
 
+<!-- GMERIA-VISUAL-BEGIN -->
+
+
+[![Actual screenshot of Gmeria v0.15.2 library](assets/gmeria-v0.15.2-biblioteca.webp)](https://gmeria.retouh223.workers.dev/)
+
+*Gmeria v0.15.2 — personal library in dark mode, with navigation to transcription and AI. Actual interface screenshot showing an empty library.*
+
+[View the portfolio case study](https://fel-os19.github.io/gmeria-en.html)
+<!-- GMERIA-VISUAL-END -->
+
+
 **AI-assisted knowledge management and audio transcription | Independent project in development**
 
 [Español](README.es.md) · [Architecture](docs/architecture.md) · [Technical decisions](docs/decisions.md)

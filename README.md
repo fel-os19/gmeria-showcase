@@ -3,6 +3,17 @@
 
 # Gmeria — Presentación técnica
 
+<!-- GMERIA-VISUAL-BEGIN -->
+
+
+[![Captura real de la biblioteca de Gmeria v0.15.2](assets/gmeria-v0.15.2-biblioteca.webp)](https://gmeria.retouh223.workers.dev/)
+
+*Gmeria v0.15.2 — biblioteca personal en modo oscuro, con navegación hacia transcripción e IA. Captura real de la interfaz con una biblioteca vacía.*
+
+[Ver caso de estudio en el portafolio](https://fel-os19.github.io/gmeria.html)
+<!-- GMERIA-VISUAL-END -->
+
+
 **Proyecto independiente en desarrollo · Gestión del conocimiento y transcripción de audio asistidas por IA**
 
 [English](README.en.md) · [Arquitectura conceptual](docs/architecture.md) · [Decisiones técnicas](docs/decisions.md) · [Portafolio](https://fel-os19.github.io/gmeria.html)
